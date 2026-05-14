@@ -1,0 +1,3 @@
+Repo Name: 5min-crypto-direction-signals
+Title: 5min Crypto Direction Signals
+Description: 5-minute crypto direction signals for Polymarket BTC markets. Multi-source signal generation pipeline with confidence scoring and position sizing. Real-time predictions at metapoi.com
